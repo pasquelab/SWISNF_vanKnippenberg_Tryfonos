@@ -1,4 +1,5 @@
-Supplementary Files
+Supplementary Files.
+All Supplementary Tables can also be downloaded on Zenodo: 10.5281/zenodo.24163839
 
 Supplementary Table 1:
 Differential Gene expression analysis of multiomic dataset. DT: DMSO-TE. DM: DMSO-missTE. DE: DMSO-EPI. AT: ACBI1-TE. AM: ACBI1-missTE.
